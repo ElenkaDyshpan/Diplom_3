@@ -36,7 +36,7 @@ class TestMainPage:
     @allure.title('Проверка закрытия модального окна с информацией об ингредиенте')
     @allure.description(
         'Тестирование закрытия модального окна с информацией об ингредиенте при клике на крестик внутри него')
-    def test_ingredient_modal_showing(self, start_from_main_page):
+    def test_ingredient_modal_closing(self, start_from_main_page):
         main_page = MainPage(start_from_main_page)
         ingredient_locator = TestData.ingredient_data['locator']
         main_page.click_on_ingredient(ingredient_locator)
